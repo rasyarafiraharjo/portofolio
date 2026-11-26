@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">PORTO<span>FOLIO.</span></h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#skills">Keahlian</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <div class="home-content">
+        <p class="welcome">SELAMAT DATANG DI PORTOFOLIO SAYA</p>
+        <h1>Halo, Saya <span>Nama Kamu</span></h1>
+        <h2>Pelajar Jurusan RPL</h2>
+
+        <p>
+            Saya sedang belajar mengembangkan website,
+            desain, dan teknologi untuk menciptakan
+            sesuatu yang bermanfaat.
+        </p>
+
+        <a href="#about" class="btn">Lihat Profil Saya</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2 class="section-title">Tentang <span>Saya</span></h2>
+
+    <div class="about-content">
+        <div class="about-box">
+            <h3>Siapa Saya?</h3>
+            <p>
+                Saya adalah seorang pelajar jurusan Rekayasa
+                Perangkat Lunak (RPL). Saya memiliki ketertarikan
+                dalam dunia teknologi, terutama pembuatan website
+                dan pengembangan aplikasi.
+            </p>
+
+            <p>
+                Saya terus belajar dan mencoba hal baru untuk
+                meningkatkan kemampuan serta pengalaman saya
+                di bidang teknologi.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2 class="section-title">Keahlian <span>Saya</span></h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Membuat struktur halaman website.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Mengatur tampilan dan desain website.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>PHP</h3>
+            <p>Mempelajari pemrograman website.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Membuat website lebih interaktif.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">Proyek <span>Saya</span></h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Website Portofolio</h3>
+            <p>
+                Website pribadi untuk memperkenalkan diri,
+                kemampuan, dan hasil karya saya.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Website Toko Online</h3>
+            <p>
+                Website sederhana untuk menampilkan produk
+                dan informasi penjualan.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Aplikasi Sekolah</h3>
+            <p>
+                Aplikasi sederhana untuk membantu
+                menyampaikan aspirasi dan pengaduan sekolah.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2 class="section-title">Hubungi <span>Saya</span></h2>
+
+    <p class="contact-desc">
+        Punya pertanyaan atau ingin bekerja sama?
+        Silakan kirim pesan melalui formulir di bawah ini.
+    </p>
+
+    <div class="contact-card">
+        <form id="contactForm">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama lengkap" required>
+
+            <label>Alamat Email</label>
+            <input type="email" placeholder="contoh@email.com" required>
+
+            <label>Pesan Kamu</label>
+            <textarea rows="5" placeholder="Tuliskan pesan kamu di sini..." required></textarea>
+
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Portofolio Saya | Dibuat dengan HTML dan CSS</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Terima kasih! Pesan kamu berhasil disiapkan.");
+    this.reset();
+});
+</script>
+
+</body>
+</html>
